@@ -1,6 +1,16 @@
 When it comes to styling, all elk-svg does is setting `class` proerty in rendered SVG element, and provide some useful features like shape of node which is fully overridable. 
 
-**Caveat**: There is no "default style": if you render a node without any CSS, it'll look like a empty-void.
+## Caveat
+
+There is no "default style": if you render a node without any CSS, it'll look like a empty-void.
+
+By default, elk algorithm's text align is different from SVG's one. Use `dominant-baseline` option to match it.
+> Note that `dominant-baseline` is not a CSS property: it's a SVG attribute can be set by CSS property.
+```css
+.elk-svg-label-component {
+  dominant-baseline: hanging;
+}
+```
 
 ## Classnames
 > First, read  the "Structure" page for ease of understand.
