@@ -1,6 +1,8 @@
 ## Terminology
 **ElkElement** is Node, Edge, Label or Port defined in [ELK json format](https://eclipse.dev/elk/documentation/tooldevelopers/graphdatastructure/jsonformat.html). Note that EdgeSection and JunctionPoint are not ElkElement: they are part of Edge. ElkElement has extra `svg` property for render-specific options. Check out "Styling" page for more information.
 
+**TopLevelElement** is a SVG `g` element. Literally it's a top-level group contains everything elk-svg created.
+
 **Group** is a SVG `g` element. Each ElkElement has its own Group. Each Group has a Component and other Groups.
 
 **Component** is a SVG element. Each ElkElement can have its own Component. Component could be anything(e.g. `<rect/>` for node, `<g><path/><polygon/></g>` for edge).
