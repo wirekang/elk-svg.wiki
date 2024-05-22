@@ -43,7 +43,7 @@ Rendering:
 
 ![image](https://github.com/wirekang/elk-svg/assets/43294688/4aad0954-a98d-4fa5-ace9-017758a70cef)
 
-Rendered Structure:
+Rendered Structure(without TopLevelGroup):
 
 ![image](https://github.com/wirekang/elk-svg/assets/43294688/7c77e539-86ab-4e12-a360-fe452c263901)
 
