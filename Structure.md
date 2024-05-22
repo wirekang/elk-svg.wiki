@@ -45,3 +45,7 @@ Rendered Structure:
 
 ![image](https://github.com/wirekang/elk-svg/assets/43294688/7c77e539-86ab-4e12-a360-fe452c263901)
 
+Detailed:
+Group for 'root' has no component because it doesn't have a shape.
+
+![image](https://github.com/wirekang/elk-svg/assets/43294688/c1175319-4e3e-486f-859e-a6eb2bc68705)
